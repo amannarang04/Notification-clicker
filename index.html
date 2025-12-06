@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cute Timer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <h2>⏳ Fun Timer</h2>
+            <p>Set the time & wait!</p>
+        </div>
+        
+        <div id="timerDisplay">00:00</div>
+
+        <div class="input-group">
+            <input type="number" id="timeInput" placeholder="Seconds..." min="1">
+        </div>
+
+        <div class="btn-group">
+            <button id="startBtn">Start</button>
+            <button id="resetBtn">Reset 🔄</button>
+        </div>
+        
+        <p id="statusMessage">Ready?</p>
+    </div>
+
+    <div id="customModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="icon">🎉</div>
+            <h2>Time's Up!</h2>
+            <p>Your countdown is finished.</p>
+            <button id="closeModalBtn">Okay!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
